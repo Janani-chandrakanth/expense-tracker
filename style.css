@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+    
+}
+
+body{
+     background-color:aliceblue;
+     display:flex;
+     justify-content: center;
+     align-items:center;
+     height:100vh;
+}
+.container{
+    background-color: rgb(248, 248, 247);
+    padding:20px;
+    width:90%;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+.balance{
+    text-align:center;
+    background: aliceblue;
+    color:rgb(140, 135, 135);
+    border-radius: 8px;
+    padding-top:5px;
+}
+.balance h1{
+    margin:0;
+    font-style:2.5rem;
+}
+.incomeExpense{
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0px;
+}
+.income,.expense{
+    flex:1;
+    text-align:center;
+}
+.money{
+    font-size:1.5rem;
+    margin:5px 0;
+}
+.Plus,.plus{
+    color:green;
+    font-weight:bold;
+}
+.Minus,.minus{
+    color:red;
+    font-weight:bold;
+}
+.list{
+    list-style:none;
+    padding:0;
+    max-height:120px;
+    overflow-y:auto;
+}
+.list li{
+    background-color: white;
+    margin:10px 0;
+    padding:10px;
+    border:5px;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+.list .plus span,
+.list .minus span{
+    padding-right: 5px;
+}
+.list .plus{
+    border-color: green;
+}
+.list .minus{
+    border-color:red;
+}
+.formControl{
+    margin-bottom:10px;
+}
+.formControl label{
+    display:flex;
+    margin-bottom:5px;
+}
+.formControl input{
+    width:100%;
+    padding:8px;
+    border:1px solid grey;
+    border-radius:4px;
+}
+.btn{
+    width:100%;
+    padding:10px;
+    background-color:rgb(54, 152, 239);
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:1rem;
+    border-radius:4px;
+
+}
+.btn:hover{
+    background-color: lightblue;
+}
+.delete{
+    width:25px;
+    height:25px;
+    cursor:pointer;
+    font-weight:bold;
+}
